@@ -20,7 +20,7 @@
 | 太陽光パネル | エル光源 FDS-RCF020M ||
 | 鉛蓄電池 | 電菱 JC20-12 ||
 | チャージコントローラ | 電菱 SA-MN05-8 ||
-| サーキットプロテクタ | 三菱電機 CP30-BA 1P-M 3A ||
+| サーキットプロテクタ | 三菱電機 CP30-BA1P1-M3A ||
 | 防水ボックス | FIBOX ARCA403015 ||
 | 固定用アルミフレーム | ミスミ NFSL8-4040 溝幅10mm ||
 | 外部機器用ケーブルグランド | AVC MG12A-08B/MG25A-10B ||
@@ -29,6 +29,6 @@
 | ラズベリーパイ | Raspberry Pi 4 Model B | 無線LAN使用時、5GHz帯を使用しないこと |
 | SDカード | 稼働環境構築済（Raspberry Pi OS） ||
 
-![内部平面図](../raw/main/image/pifield-inside.png)
-内部平面図の画像ファイルは次のリンクからダウンロードできます。  
-[内部平面図](../blob/main/image/pifield-inside.png)
+![内部レイアウト図](../raw/main/image/pifield-inside.png)
+内部レイアウト図の画像ファイルは次のリンクからダウンロードできます。  
+[内部レイアウト図](../blob/main/image/pifield-inside.png)

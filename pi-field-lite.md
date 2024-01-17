@@ -1,7 +1,7 @@
 ## 1. 外形図
-![外形図](../raw/main/image/pifieldlite.png)  
+![外形図](../raw/main/image/pifieldlite-outside.png)  
 外形図の画像ファイルは次のリンクからダウンロードできます。  
-[外形図](../blob/main/image/pifieldlite.png)  
+[外形図](../blob/main/image/pifieldlite-outside.png)  
 
 ## 2. 仕様
 | 項目 | 仕様 | 備考 |
@@ -20,7 +20,7 @@
 | 太陽光パネル | エル光源 FDS-RCF015M ||
 | リチウムイオン電池 | NEC Energy Solutions ALM7s ||
 | チャージコントローラ | エル光源 MDC-CTRL-V4 ||
-| サーキットプロテクタ | 三菱電機 CP30-BA 1P-M 3A ||
+| サーキットプロテクタ | 三菱電機 CP30-BA1P1-M3A ||
 | 防水ボックス | FIBOX CUSTOM ||
 | 固定用アルミフレーム | ミスミ NFSL6-3030 溝幅8mm ||
 | 外部機器用ケーブルグランド | AVC MG25A-10-B/MG12A-08-B ||
@@ -28,3 +28,7 @@
 | 4G通信モジュール 4GPi | MT4GP100MC01 ||
 | ラズベリーパイ | Raspberry Pi 4 Model B | 無線LAN使用時、5GHz帯を使用しないこと |
 | SDカード | 稼働環境構築済（Raspberry Pi OS） ||
+
+![内部レイアウト図](../raw/main/image/pifieldlite-inside.png)
+内部レイアウト図の画像ファイルは次のリンクからダウンロードできます。  
+[内部レイアウト図](../blob/main/image/pifieldlite-inside.png)
