@@ -29,6 +29,6 @@
 | ラズベリーパイ | Raspberry Pi 4 Model B | 無線LAN使用時、5GHz帯を使用しないこと |
 | SDカード | 稼働環境構築済（Raspberry Pi OS） ||
 
-![内部レイアウト図](../raw/main/image/pifieldlite-inside.png)
+![内部レイアウト図](../raw/main/image/pifieldlite-inside.png) 
 内部レイアウト図の画像ファイルは次のリンクからダウンロードできます。  
 [内部レイアウト図](../blob/main/image/pifieldlite-inside.png)
