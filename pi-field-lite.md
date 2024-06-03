@@ -35,4 +35,4 @@
 
 ## 4. マニュアル
 Pi-field Lite のマニュアル一覧は次のリンク先から参照できます。  
-[Pi-field Lite マニュアル一覧](../src/patch2.1/manual-lite)
+[Pi-field Lite マニュアル一覧](../src/main/manual-lite)

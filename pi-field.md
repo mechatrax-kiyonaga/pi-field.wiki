@@ -36,4 +36,4 @@
 ## 4. マニュアル
 
 Pi-field のマニュアル一覧は次のリンク先から参照できます。  
-[Pi-field マニュアル一覧](../src/patch2.1/manual)
+[Pi-field マニュアル一覧](../src/main/manual)
